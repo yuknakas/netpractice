@@ -51,7 +51,7 @@ Each layer is independent from one another and encapsules the data by adding hea
 - Made by 4 layers, with Layer 3: transport being handled by TCP (transition control protocol) and Layer 2: Internet being handled by IP (Internet Protocol)
 
 ## IPv4 vs. IPv6
-- Different versions of the IP (version 4 vs. version 6)
+- Different versions of the IP (version 4 vs. version 6), v4 uses 32 bits while v6 used 128 bits, providing more available addresses
 - The two versions are not interchangable, and they do not work cross-version (eg. IPv4 and IPv6 do not communicate)
 - While IPv6 is a newer version, the older IPv4 is still widely uses, especially in older machines
 - Newer products may have two interfaces, one for each version
@@ -108,6 +108,13 @@ Prefix-length: \20
 - 172.16.0.0 ~ 172.31.255.255: same as above
 - 192.168.0.0 ~ 192.168.255.255: same as above
 - 169.254.0.0 ~ 189.254.255.255: APIPA (Automatic Private Internat Protocol Address). Used when DHCP server is unavailable/busy, used to stop unusual broadcasting. Only available in LAN.
+
+## Bonus: NAT (Network Address Translation)
+**The IPv4 only has a bit above 4 billion addresses available, but there are obviously way more machines...**
+- NAT (Network Address Translation) is used mainly in routers to allow machines in an internet to use the same global IP address, while assigning each machine a private IP address which uses addresses that are reserved for private use.
+- This allows many machines to share the same private IP as long as they are in different networks, while allowing connection to the internet using only one public IP address
+- Pros: Efficient allocation of limited resources, improved security and privacy as private IP is not shown to public, all hidden behind the same public IP
+- Cons: Potential issues with translation may cause routing errors
 
 # Resourcs
 - Amino E. (2010). *Sanpunkan Network Kisokouza* [3 Minute Network Basic Lecture], Tokyo: Gizyutsu-hyouronsya, inc.
