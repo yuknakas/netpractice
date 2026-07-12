@@ -137,3 +137,5 @@ This project requires 10 files exported by the training interface (level1.json .
 ├── level9.json
 └── level10.json
 ```
+## AI Usage
+AI was used to help the student understand the debug messages from the NetPractice interface. Once student learned what the major error messages meant, AI was no longer used for the project
