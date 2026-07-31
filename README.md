@@ -172,7 +172,26 @@ WARNING: NAT is not used in netpractice, but I have included it here as it is re
 - Cons: Potential issues with translation may cause routing errors
 
 # Resources
-- Amino E. (2010). *Sanpunkan Network Kisokouza* [3 Minute Network Basic Lecture], Tokyo: Gizyutsu-hyouronsya, inc.
+- [Amino E. (2010). *Sanpunkan Network Kisokouza* [3 Minute Network Basic Lecture], Tokyo: Gizyutsu-hyouronsya, inc.](https://www.bing.com/ck/a?!&&p=302bc5cacd11463cd708fb1982192637a255e1b2592ae9ad68bd3297915817c9JmltdHM9MTc4NTM2OTYwMA&ptn=3&ver=2&hsh=4&fclid=183c78a8-0cab-60ea-2980-6eb50dae6176&psq=%e4%b8%89%e5%88%86%e9%96%93%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e5%9f%ba%e7%a4%8e%e8%ac%9b%e5%ba%a7&u=a1aHR0cHM6Ly9naWh5by5qcC9ib29rLzIwMTAvOTc4LTQtNzc0MS00MzczLTY)  
+```
+	1. OSI Model: Section 7
+	2. TCP/IP Model: Section 10
+	3. Switches: Section 13, 17
+	4. The IP Address: Section 21
+	5. IPv4 vs OPv6: Section 20
+	6. Masking: Section 22, 23, 24
+	7. CDIR Notation: Section 24
+	8. Routers: Section 29
+	9. Routing: Section 31, 32
+	10. Default Gateway: Section 30
+	11. Special IP Addresses to be aware of: XXXX
+	12. NAT: XXXX
+```
+- [*IP Address* Wikipedia](https://en.wikipedia.org/wiki/IP_address)  
+```
+	4. The IP Address
+```
+
 
 # Submission Details
 This project requires 10 files exported by the training interface (level1.json ... level0.json) to be stored in the root repository along with this README.md file.  
